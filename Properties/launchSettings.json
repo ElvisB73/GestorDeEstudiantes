@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "GestordeCalificaciones": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
